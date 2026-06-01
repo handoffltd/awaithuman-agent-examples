@@ -96,8 +96,8 @@ I have successfully processed your refund of $750...
 
 ## AwaitHuman API Documentation
 
-(https://api.awaithuman.dev/docs)
+https://api.awaithuman.dev/docs
 
 ## Claude API Documentation
 
-(https://docs.anthropic.com/claude/reference)
+https://docs.anthropic.com/claude/reference
